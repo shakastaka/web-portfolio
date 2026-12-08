@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Konfigurirajte kovinski nadstrešek, ograjo, vrata ali okvir. Prilagodite mere, material in barvo ter pripravite tehnično specifikacijo KOVINA.">
+  <meta name="theme-color" content="#f6f5f0">
+  <title>KOVINA | Kovinske konstrukcije po meri</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./drawing.js" defer></script>
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#vsebina">Preskoči na vsebino</a>
+  <header class="site-header" id="vrh">
+    <div class="shell header-inner">
+      <a class="brand" href="#vrh" aria-label="KOVINA – na vrh"><span class="brand-mark" aria-hidden="true"></span>KOVINA</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Meni<span aria-hidden="true"></span></button>
+      <nav class="site-nav" id="primary-nav" aria-label="Glavna navigacija">
+        <a href="#storitve">Storitve</a>
+        <a href="#projekti">Projekti</a>
+        <a href="#postopek">Postopek</a>
+        <a href="#kontakt">Kontakt</a>
+        <a class="mobile-quote" href="#konfigurator">Pripravite povpraševanje</a>
+      </nav>
+      <a class="button button-outline header-cta" href="#konfigurator">Pripravite povpraševanje</a>
+    </div>
+  </header>
+
+  <main id="vsebina">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="./assets/hero.jpg" alt="Grafiten jeklen nadstrešek ob sodobni hiši iz betona in lesa" width="1774" height="887" fetchpriority="high">
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Kovinarstvo po meri</p>
+          <h1 id="hero-title">Kovina.<br>Po vaši meri.</h1>
+          <p class="hero-description">Načrtujemo, izdelujemo in montiramo kovinske nadstreške, ograje, vrata in konstrukcije po meri.</p>
+          <div class="hero-actions"><a class="button button-accent" href="#konfigurator">Odprite konfigurator</a><a class="hero-secondary" href="#storitve">Raziščite storitve</a></div>
+        </div>
+        <div class="hero-drawing" id="hero-preview" hidden>
+          <label for="hero-type">Predogled konstrukcije</label><select id="hero-type"></select>
+          <div id="hero-diagram" class="diagram"></div>
+          <a class="hero-preview-link" href="#konfigurator">Prilagodite mere in izvedbo</a>
+        </div>
+        <div class="hero-foot"><span><a href="#nadstreski">Nadstreški</a><i aria-hidden="true"></i><a href="#ograje">Ograje</a><i aria-hidden="true"></i><a href="#vrata">Vrata</a><i aria-hidden="true"></i><a href="#konstrukcije">Konstrukcije</a></span><span>Prikaz jeklenega nadstreška</span></div>
+      </div>
+    </section>
+
+    <section class="section shell services" id="storitve" aria-labelledby="services-title">
+      <div class="section-intro">
+        <div><p class="eyebrow">Storitve</p><h2 id="services-title">Od prve mere<br>do montaže.</h2></div>
+        <p>Za dvorišče, vhod ali objekt. Obliko, način pritrditve in površinsko zaščito izberemo glede na lokacijo in uporabo.</p>
+      </div>
+      <div class="service-layout">
+        <figure class="service-feature" id="service-photo">
+          <img data-service-photo="canopy" class="is-current" src="./assets/canopy.jpg" alt="Samostoječi jekleni nadstrešek ob hiši" width="1360" height="765" loading="lazy">
+          <img data-service-photo="fence" src="./assets/fence.jpg" alt="Jeklena ograja z navpičnimi letvami na betonskem podzidku" width="1360" height="907" loading="lazy" aria-hidden="true">
+          <img data-service-photo="gate" src="./assets/gate.jpg" alt="Grafitna drsna vrata z vodoravnimi letvami ob dovozu" width="1360" height="765" loading="lazy" aria-hidden="true">
+          <img data-service-photo="frame" src="./assets/frame.jpg" alt="Zunanje jekleno stopnišče s podestom" width="1360" height="907" loading="lazy" aria-hidden="true">
+        </figure>
+        <div class="service-list">
+          <article id="nadstreski">
+            <h3><button type="button" data-service="canopy" aria-controls="service-photo" aria-pressed="true" aria-describedby="canopy-detail">Nadstreški</button></h3>
+            <img src="./assets/canopy.jpg" alt="" width="1360" height="765" loading="lazy">
+            <p id="canopy-detail">Za parkirna mesta, terase in vhode. Samostoječi ali pritrjeni na objekt, s kritino in odvodnjavanjem po dogovoru.</p>
+            <a class="configure-link" data-configure="canopy" href="#konfigurator">Nastavite nadstrešek</a>
+          </article>
+          <article id="ograje">
+            <h3><button type="button" data-service="fence" aria-controls="service-photo" aria-pressed="false" aria-describedby="fence-detail">Ograje</button></h3>
+            <img src="./assets/fence.jpg" alt="" width="1360" height="907" loading="lazy">
+            <p id="fence-detail">Dvoriščne, balkonske in stopniščne ograje. Izvedba z letvami, mrežo ali perforirano pločevino.</p>
+            <a class="configure-link" data-configure="fence" href="#konfigurator">Nastavite ograjo</a>
+          </article>
+          <article id="vrata">
+            <h3><button type="button" data-service="gate" aria-controls="service-photo" aria-pressed="false" aria-describedby="gate-detail">Vrata</button></h3>
+            <img src="./assets/gate.jpg" alt="" width="1360" height="765" loading="lazy">
+            <p id="gate-detail">Drsna ali krilna dvoriščna vrata ter vrata za osebni prehod. Priprava za ročno odpiranje ali pogon.</p>
+            <a class="configure-link" data-configure="gate" href="#konfigurator">Nastavite vrata</a>
+          </article>
+          <article id="konstrukcije">
+            <h3><button type="button" data-service="frame" aria-controls="service-photo" aria-pressed="false" aria-describedby="frame-detail">Kovinske konstrukcije</button></h3>
+            <img src="./assets/frame.jpg" alt="" width="1360" height="907" loading="lazy">
+            <p id="frame-detail">Stopnice, podesti in nosilni okvirji. Detajle spojev in montaže uskladimo z načrtom objekta.</p>
+            <a class="configure-link" data-configure="frame" href="#konfigurator">Nastavite konstrukcijo</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section project-section" id="projekti" aria-labelledby="projects-title">
+      <div class="shell">
+        <div class="section-intro">
+          <div><p class="eyebrow">Projekti</p><h2 id="projects-title">Primeri izvedb.</h2></div>
+          <p>Primeri oblik, materialov in detajlov. V galeriji so ustvarjene arhitekturne vizualizacije za ponazoritev možnih izvedb.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filtriraj primere po kategoriji">
+          <button type="button" data-filter="all" aria-pressed="true">Vse izvedbe</button>
+          <button type="button" data-filter="canopy" aria-pressed="false">Nadstreški</button>
+          <button type="button" data-filter="fence" aria-pressed="false">Ograje</button>
+          <button type="button" data-filter="gate" aria-pressed="false">Vrata</button>
+          <button type="button" data-filter="frame" aria-pressed="false">Konstrukcije</button>
+        </div>
+        <p id="filter-status" class="sr-only" role="status"></p>
+        <div class="project-grid">
+          <article class="project" data-category="canopy">
+            <a class="project-image" href="./assets/canopy.jpg" aria-label="Povečaj sliko: Samostoječi nadstrešek"><img src="./assets/canopy.jpg" alt="Samostoječi grafitni nadstrešek ob stanovanjski hiši" width="1360" height="765" loading="lazy"><span aria-hidden="true">+</span></a>
+            <h3>Samostoječi nadstrešek</h3><p>Jekleni okvir · ravna streha · grafitni premaz</p>
+          </article>
+          <article class="project" data-category="fence">
+            <a class="project-image" href="./assets/fence.jpg" aria-label="Povečaj sliko: Ograja z navpičnimi letvami"><img src="./assets/fence.jpg" alt="Temne jeklene letve na nizkem betonskem zidu" width="1360" height="907" loading="lazy"><span aria-hidden="true">+</span></a>
+            <h3>Ograja z navpičnimi letvami</h3><p>Jeklene letve · betonski podzidek · odprto polnilo</p>
+          </article>
+          <article class="project" data-category="gate">
+            <a class="project-image" href="./assets/gate.jpg" aria-label="Povečaj sliko: Drsna dvoriščna vrata"><img src="./assets/gate.jpg" alt="Temna drsna vrata med betonskima zidovoma ob dovozu" width="1360" height="765" loading="lazy"><span aria-hidden="true">+</span></a>
+            <h3>Drsna dvoriščna vrata</h3><p>Vodoravne letve · kovinski okvir · matirana površina</p>
+          </article>
+          <article class="project" data-category="frame">
+            <a class="project-image" href="./assets/frame.jpg" aria-label="Povečaj sliko: Zunanje jekleno stopnišče"><img src="./assets/frame.jpg" alt="Črno kovinsko stopnišče ob betonskem objektu" width="1360" height="907" loading="lazy"><span aria-hidden="true">+</span></a>
+            <h3>Zunanje jekleno stopnišče</h3><p>Nosilni jekleni okvir · podest · mrežno polnilo</p>
+          </article>
+        </div>
+      </div>
+      <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+        <button type="button" class="lightbox-close" aria-label="Zapri sliko" autofocus>×</button>
+        <img alt="">
+        <div class="lightbox-caption"><h3 id="lightbox-title"></h3><p></p></div>
+        <div class="lightbox-controls">
+          <button type="button" data-slide="-1">Prejšnja</button>
+          <span id="image-position" aria-live="polite"></span>
+          <button type="button" data-slide="1">Naslednja</button>
+        </div>
+      </dialog>
+    </section>
+
+    <section class="section config-section" id="konfigurator" aria-labelledby="config-title">
+      <div class="shell">
+        <div class="section-intro">
+          <div><p class="eyebrow">Konfigurator</p><h2 id="config-title">Od mere<br>do sheme.</h2></div>
+          <p>Nastavite mere, material in izvedbo. Shema se sproti prilagaja, iz nastavitev pa lahko pripravite tehnično specifikacijo. Podatki se ne pošiljajo.</p>
+        </div>
+        <div class="config-layout" id="config-workspace" hidden>
+          <form id="quote-form" class="wizard" autocomplete="off" novalidate>
+            <div class="wizard-progress"><p id="step-progress"></p><progress id="step-meter" max="7" value="1" aria-label="Napredek povpraševanja"></progress></div>
+            <h3 id="step-title" tabindex="-1"></h3>
+            <div id="step-fields"></div>
+            <div class="wizard-actions">
+              <a class="diagram-jump" href="#diagram-panel">Poglejte shemo</a>
+              <button type="button" class="button button-outline" id="step-back" hidden>Nazaj</button>
+              <button type="submit" class="button button-accent" id="step-next">Naprej</button>
+            </div>
+            <p class="download-status" id="download-status" role="status"></p>
+          </form>
+          <aside class="quote-summary" id="diagram-panel" aria-labelledby="summary-title">
+            <div class="diagram-heading"><h3 id="summary-title">Vaša konstrukcija</h3><span id="diagram-type"></span></div>
+            <div class="diagram-modes" role="group" aria-label="Način prikaza"><button type="button" data-mode="visual" aria-pressed="true">Aksonometrija</button><button type="button" data-mode="technical" aria-pressed="false">Tehnična shema</button></div>
+            <div id="live-diagram" class="diagram"></div>
+            <p class="diagram-note">Okvirna geometrija. Za izdelavo sta potrebna izmera in tehnični načrt.</p>
+            <button type="button" class="button button-accent" id="open-spec">Odprite specifikacijo</button>
+            <details class="diagram-summary"><summary>Trenutni izbor</summary><dl id="live-summary"></dl></details>
+          </aside>
+        </div>
+        <section class="spec-sheet" id="specification" aria-labelledby="spec-title" hidden>
+          <div class="spec-header"><div><p class="eyebrow">KOVINA</p><h3 id="spec-title" tabindex="-1">Tehnična specifikacija</h3></div><p id="spec-date"></p></div>
+          <div class="spec-body"><figure><div id="spec-diagram" class="diagram"></div><figcaption id="spec-mode"></figcaption></figure><dl id="spec-rows"></dl></div>
+          <p class="spec-warning">Predstavitvena shema brez statičnega izračuna ali preverjanja varnosti. Mere in izvedbo je treba potrditi pred izdelavo.</p>
+          <div class="spec-actions"><button type="button" id="edit-spec" class="button button-outline">Nazaj na urejanje</button><button type="button" id="copy-spec" class="button button-outline">Kopirajte povzetek</button><button type="button" id="download-svg" class="button button-outline">Prenesite SVG</button><button type="button" id="print-spec" class="button button-accent">Natisnite / PDF</button></div>
+          <p id="spec-status" role="status"></p><textarea id="copy-fallback" aria-label="Besedilo za kopiranje" readonly hidden></textarea>
+        </section>
+        <noscript><p>Za uporabo konfiguratorja omogočite JavaScript v brskalniku.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section shell process" id="postopek" aria-labelledby="process-title">
+      <div><p class="eyebrow">Postopek izdelave</p><h2 id="process-title">Kako poteka<br>izvedba.</h2><p>Od pogovora o uporabi do pregleda na mestu montaže.</p></div>
+      <ol class="timeline">
+        <li><h3>Posvet</h3><p>Pogovorimo se o namenu, okvirnih merah, želeni izvedbi in prostoru za montažo.</p></li>
+        <li><h3>Izmera</h3><p>Na lokaciji preverimo mere, višinske razlike, podlago in dostop.</p></li>
+        <li><h3>Načrtovanje</h3><p>Uskladimo postavitev, material, pritrditve in površinsko zaščito.</p></li>
+        <li><h3>Izdelava</h3><p>V delavnici pripravimo profile, sestavimo elemente in izvedemo dogovorjeno zaščito.</p></li>
+        <li><h3>Montaža</h3><p>Elemente namestimo, preverimo pritrditve in preizkusimo gibljive dele.</p></li>
+      </ol>
+    </section>
+
+    <section class="section faq-section" aria-labelledby="faq-title">
+      <div class="shell faq-layout">
+        <div><p class="eyebrow">Pogosta vprašanja</p><h2 id="faq-title">Pred naročilom.</h2></div>
+        <div class="faq-list">
+          <details><summary>Katere podatke pripravim za povpraševanje?</summary><p>Navedite vrsto konstrukcije, okvirne mere in namen uporabe. Pri načrtovanju pomagata tudi fotografija lokacije in podatek o obstoječi podlagi.</p></details>
+          <details><summary>Kakšna zaščita je primerna za jeklo na prostem?</summary><p>Vroče cinkanje ščiti jeklo pred korozijo. Kjer je pomemben tudi barvni videz, se lahko glede na okolje in izvedbo izbere dodatni prašni premaz.</p></details>
+          <details><summary>Kaj je treba pripraviti pred montažo nadstreška?</summary><p>Najprej preverimo stanje podlage, možnosti sidranja in dostop. Pri novi podlagi se lega temeljev in sidrišč določi po izmeri in načrtu.</p></details>
+          <details><summary>Kdaj so primerna drsna vrata?</summary><p>Ob dovozu mora biti dovolj prostora, da se krilo lahko odmakne ob ograjo. Pri krilnih vratih preverimo prostor za odpiranje in naklon dovoza.</p></details>
+          <details><summary>Ali se povpraševanje pošlje?</summary><p>Povzetek lahko prenesete ali natisnete. Brskalnik lahko shrani nastavitve konstrukcije. Kontaktni podatki, opombe in predogledi fotografij se ob ponovnem nalaganju strani izbrišejo.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="kontakt" aria-labelledby="contact-title">
+      <div class="shell contact-inner">
+        <div><p class="eyebrow">Kontakt</p><h2 id="contact-title">Kaj potrebujete?</h2><p>Začnite z vrsto konstrukcije in okvirnimi merami.</p></div>
+        <a class="button button-accent" href="#konfigurator">Odprite konfigurator</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="brand" href="#vrh" aria-label="KOVINA – na vrh"><span class="brand-mark" aria-hidden="true"></span>KOVINA</a>
+      <p>Predstavitveni projekt spletnega oblikovanja.</p>
+      <nav aria-label="Navigacija v nogi"><a href="#storitve">Storitve</a><a href="#projekti">Projekti</a><a href="#kontakt">Kontakt</a></nav>
+    </div>
+  </footer>
+</body>
+</html>

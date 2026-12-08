@@ -1,0 +1,3 @@
+# KOVINA — opis za pregled portfelja
+
+KOVINA je predstavitvena spletna stran za kovinske nadstreške, ograje, vrata in okvirje. Obiskovalec spremeni mere, material, površinsko obdelavo in dodatke ter takoj vidi učinek na parametrični shemi SVG. Povezane nastavitve upoštevajo vrsto konstrukcije in izbrano obdelavo, tehnični pogled pa označi širino, višino in dolžino oziroma globino. Iz iste konfiguracije nastane datirana specifikacija z risbo in podatki. Povzetek je mogoče kopirati, shemo prenesti kot SVG ali specifikacijo natisniti in shraniti kot PDF. Zasnova združuje arhitekturne vizualizacije in postopen vnos povpraševanja. Shema služi pogovoru o izvedbi, brez statičnega izračuna ali pošiljanja podatkov.
