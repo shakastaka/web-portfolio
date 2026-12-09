@@ -35,10 +35,11 @@
   let saved;
   try { saved = JSON.parse(localStorage.getItem(storageKey)); } catch {}
   const serviceFromUrl = new URLSearchParams(location.search).get("storitev");
+  const areaFromUrl = Number(new URLSearchParams(location.search).get("povrsina"));
   const state = {
     service: has(services,serviceFromUrl) ? serviceFromUrl : has(services,saved?.service) ? saved.service : "redno",
     room: has(rooms,saved?.room) ? saved.room : "stanovanje",
-    area: validArea(saved?.area) ? saved.area : 60,
+    area: validArea(areaFromUrl) ? areaFromUrl : validArea(saved?.area) ? saved.area : 60,
     frequency: has(frequencies,saved?.frequency) ? saved.frequency : "enkrat",
     extras: Array.isArray(saved?.extras) ? [...new Set(saved.extras.filter(key => has(extras,key)))] : [],
     date: dateIndex(saved?.date) >= 0 ? saved.date : iso(baseDay),
@@ -285,5 +286,12 @@
 
   renderDates();
   update();
+  if (validArea(areaFromUrl)) {
+    try {
+      const url = new URL(location.href);
+      url.searchParams.delete("povrsina");
+      history.replaceState(null, "", url);
+    } catch {}
+  }
   layout.hidden = false;
 })();

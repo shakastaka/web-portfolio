@@ -6,50 +6,60 @@
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#F7F6EE">
   <meta name="description" content="Spoznajte možnosti čiščenja doma ali pisarne in pripravite okvirni izračun.">
-  <title>Čist prostor. Lažji dan. | ČISTO</title>
+  <title>Čisto za vsak dan | ČISTO</title>
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css">
   <script src="./site.js" defer></script>
-  
+  <script src="./pricing.js" defer></script><script src="./quick-quote.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#vsebina">Preskoči na vsebino</a>
   <header class="site-header"><div class="shell header-layout">
-    <a class="brand" href="./index.html" aria-label="ČISTO – domov"><span class="brand-mark" aria-hidden="true"></span>čisto<span class="brand-dot">.</span></a>
+    <a class="brand" href="./index.html" aria-label="ČISTO – domov"><svg class="icon wordmark-icon" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c4-7 9-12 20-16M7 25c5-7 10-11 20-14M14 28c4-5 8-7 14-9"/></svg>čisto<span class="brand-dot">.</span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" hidden>Meni<span aria-hidden="true"></span></button>
     <nav id="primary-nav" class="site-nav" aria-label="Glavna navigacija"><a href="./storitve.html">Storitve</a><a href="./o-nas.html">O nas</a><a href="./kontakt.html">Kontakt</a></nav>
     <a class="button header-order" href="./narocilo.html">Izračunajte ceno</a>
   </div></header>
   <main id="vsebina"><section class="home-hero shell">
-    <div class="hero-copy"><p class="section-label">Čiščenje doma in pisarne</p>
-      <h1>Čist prostor.<br><em>Lažji dan.</em></h1>
-      <p>Od rednega čiščenja do temeljite priprave na selitev. Izberite, kaj potrebujete, in preverite okvirno ceno.</p>
-      <div class="hero-actions"><a class="button " href="./narocilo.html">Izračunajte ceno</a><a class="plain-link" href="./storitve.html">Oglejte si storitve</a></div>
+    <div class="hero-mast">
+      <div><p class="section-label">Čiščenje doma in pisarne</p><h1>Čisto za <em>vsak dan.</em></h1></div>
+      <p>Od sprotnega čiščenja doma do priprave praznega stanovanja. Vi določite, kaj potrebuje prostor.</p>
     </div>
-    <div class="hero-media">
-      <img class="" src="./assets/hero.jpg" alt="Čistilka v zelenem predpasniku briše kuhinjski pult v svetlem stanovanju" fetchpriority="high">
-      <a class="hero-tile" href="./narocilo.html"><strong>Izberite obseg</strong><span>Vrsta čiščenja, kvadratura in dodatki</span></a>
+    <div class="hero-story">
+      <figure class="hero-feature"><img class="" src="./assets/hero.jpg" alt="Roka v zelenem rokavu z rumeno krpo briše teraco pult" fetchpriority="high"></figure>
+      <figure class="hero-detail"><img class="" src="./assets/regular.jpg" alt="Sesalna šoba na lesenem podu" loading="lazy"><figcaption>Od pulta do tal.</figcaption></figure>
+      <section class="quote-preview" aria-labelledby="quick-title">
+        <div class="quick-head"><h2 id="quick-title">Hiter izračun</h2><svg class="icon " aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c4-7 9-12 20-16M7 25c5-7 10-11 20-14M14 28c4-5 8-7 14-9"/></svg></div>
+        <p>Stanovanje · enkratno čiščenje</p>
+        <form data-quick-quote action="./narocilo.html" method="get" hidden>
+          <div class="quick-fields"><label>Vrsta čiščenja<select name="storitev"></select></label><label>Površina (m²)<input name="povrsina" type="number" inputmode="numeric" min="15" max="250" step="1" value="60" required></label></div>
+          <div class="quick-result"><span>Okvirna cena</span><output aria-live="polite"></output></div>
+          <button type="submit" class="button">Nadaljujte na naročilo</button>
+        </form>
+        <noscript><a class="button " href="./narocilo.html">Odprite naročilo</a></noscript>
+      </section>
     </div>
   </section>
   <section class="home-services shell"><div class="section-head"><div><p class="section-label">Storitve</p><h2>Po meri prostora.</h2></div><p>Izberite med sprotnim vzdrževanjem, temeljitim čiščenjem in pripravo praznega prostora.</p></div>
-    <div class="service-directory"><article><a href="./redno-ciscenje.html"><h3>Redno čiščenje</h3><span>Enkratni obisk ali redni ritem. Sprotno čiščenje ohranja urejene prostore, ki jih najpogosteje uporabljate.</span></a></article><article><a href="./generalno-ciscenje.html"><h3>Generalno čiščenje</h3><span>Poleg običajnih površin obravnavamo robove, dostopne obloge in mesta, kjer se nabira umazanija. Primerno za občasno osvežitev doma.</span></a></article><article><a href="./ciscenje-ob-selitvi.html"><h3>Čiščenje ob selitvi</h3><span>Storitev je namenjena pretežno praznemu stanovanju. Ko je pohištvo umaknjeno, se lahko posvetimo notranjosti praznih omar in robovom.</span></a></article></div>
+    <div class="service-directory"><article data-service="redno"><a href="./redno-ciscenje.html"><svg class="icon " aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M8 16h17l-2 12H10l-2-12Zm2 0a6.5 6.5 0 0 1 13 0M5 8h6M8 5v6"/></svg><div><h3>Redno čiščenje</h3><span>Enkratni obisk ali redni ritem. Sprotno čiščenje ohranja urejene prostore, ki jih najpogosteje uporabljate.</span></div></a></article><article data-service="generalno"><a href="./generalno-ciscenje.html"><svg class="icon " aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m18 4 3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7ZM6 19v8m-4-4h8"/></svg><div><h3>Generalno čiščenje</h3><span>Poleg običajnih površin obravnavamo robove, dostopne obloge in mesta, kjer se nabira umazanija. Primerno za občasno osvežitev doma.</span></div></a></article><article data-service="selitev"><a href="./ciscenje-ob-selitvi.html"><svg class="icon " aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m4 10 12-6 12 6v14l-12 5-12-5V10Zm0 0 12 5 12-5M16 15v14m-5-21 11 5v5"/></svg><div><h3>Čiščenje ob selitvi</h3><span>Storitev je namenjena pretežno praznemu stanovanju. Ko je pohištvo umaknjeno, se lahko posvetimo notranjosti praznih omar in robovom.</span></div></a></article></div>
   </section>
   <section class="result-band"><div class="shell result-layout"><div><p class="section-label">Prej in potem</p><h2>Razlika je<br>v podrobnostih.</h2><p>Na kuhinjskem pultu se vsakdan hitro pozna. Primerjajte isti pogled pred čiščenjem in po njem.</p></div><figure class="compare" data-compare>
     <div class="compare-frame">
       <img class="" src="./assets/after.jpg" alt="Isto kuhinjsko korito in pult po čiščenju" loading="lazy">
       <img class="compare-before" src="./assets/before.jpg" alt="Kuhinjsko korito in pult pred čiščenjem" loading="lazy">
       <span class="compare-label before-label">Prej</span><span class="compare-label after-label">Potem</span>
-      <span class="compare-divider" aria-hidden="true"><span>‹ ›</span></span>
+      <span class="compare-divider" aria-hidden="true"><span></span></span>
       <input type="range" min="0" max="100" value="50" aria-label="Delež slike pred čiščenjem" disabled>
     </div><figcaption>Ponazoritev čiščenja kuhinjskega pulta. Premaknite drsnik za primerjavo.</figcaption>
   </figure></div></section>
   <section class="shell approach"><div><p class="section-label">Kako načrtujete obisk</p><h2>Jasen dogovor<br>od začetka.</h2></div>
-    <dl><div><dt>Obseg po prostoru</dt><dd>Vrsto čiščenja in dodatke določite glede na to, kar je v prostoru treba opraviti.</dd></div><div><dt>Cena med izbiro</dt><dd>Okvirna cena in trajanje se izračunata sproti ob spremembi kvadrature ali dodatkov.</dd></div><div><dt>Termin po meri</dt><dd>Primerjajte razpoložljive termine, preden pripravite povzetek.</dd></div></dl>
+    <dl><div><svg class="icon " aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M8 16h17l-2 12H10l-2-12Zm2 0a6.5 6.5 0 0 1 13 0M5 8h6M8 5v6"/></svg><dt>Obseg po prostoru</dt><dd>Vrsto čiščenja in dodatke določite glede na to, kar je v prostoru treba opraviti.</dd></div><div><svg class="icon " aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c4-7 9-12 20-16M7 25c5-7 10-11 20-14M14 28c4-5 8-7 14-9"/></svg><dt>Cena med izbiro</dt><dd>Okvirna cena in trajanje se izračunata sproti ob spremembi kvadrature ali dodatkov.</dd></div><div><svg class="icon " aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="11"/><path d="M16 9v8l5 3"/></svg><dt>Termin po meri</dt><dd>Primerjajte razpoložljive termine, preden pripravite povzetek.</dd></div></dl>
   </section>
   <section class="action-band shell"><div><h2>Kaj potrebuje vaš prostor?</h2><p>Začnite z vrsto čiščenja in približno površino.</p></div><a class="button " href="./narocilo.html">Izračunajte ceno</a></section></main>
   <footer class="site-footer"><div class="shell">
-    <div class="footer-main"><div><a class="brand" href="./index.html" aria-label="ČISTO – domov"><span class="brand-mark" aria-hidden="true"></span>čisto<span class="brand-dot">.</span></a><p>Čiščenje domov in manjših poslovnih prostorov.</p></div>
-    <nav aria-label="Navigacija v nogi"><a href="./storitve.html">Storitve</a><a href="./o-nas.html">O nas</a><a href="./kontakt.html">Kontakt</a><a href="./narocilo.html">Izračun cene</a></nav></div>
+    <div class="footer-main"><div><a class="brand" href="./index.html" aria-label="ČISTO – domov"><svg class="icon wordmark-icon" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c4-7 9-12 20-16M7 25c5-7 10-11 20-14M14 28c4-5 8-7 14-9"/></svg>čisto<span class="brand-dot">.</span></a><p>Čiščenje domov in manjših poslovnih prostorov.</p></div>
+    <nav aria-label="Storitve v nogi"><a href="./redno-ciscenje.html">Redno čiščenje</a><a href="./generalno-ciscenje.html">Generalno čiščenje</a><a href="./ciscenje-ob-selitvi.html">Čiščenje ob selitvi</a></nav>
+    <nav aria-label="Navigacija v nogi"><a href="./o-nas.html">O nas</a><a href="./kontakt.html">Kontakt in vprašanja</a><a href="./narocilo.html">Izračun cene</a></nav></div>
     <p class="footer-note">Predstavitveni projekt spletnega oblikovanja.</p>
   </div></footer>
 </body>
