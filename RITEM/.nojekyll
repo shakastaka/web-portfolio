@@ -1,0 +1,952 @@
+
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><path fill="#2845e8" d="M0 0h64v64H0z"/><path fill="#f5f5f2" d="M13 14h18c10 0 15 5 15 12 0 6-3 10-9 12l10 12H35L24 36v14H13zm11 8v8h7c3 0 5-2 5-4s-2-4-5-4z"/><circle fill="#d6fa48" cx="52" cy="47" r="4"/></svg>
+
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f5f5f2">
+  <meta name="description" content="RITEM. / Blagajna. Predstavitvena trgovina sodobnih mestnih oblačil.">
+  <title>Blagajna | RITEM.</title>
+  <link rel="icon" href="assets/ritem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body data-page="blagajna">
+  <a class="skip" href="#vsebina">Preskoči na vsebino</a>
+  <header id="site-header"></header>
+  <main id="vsebina" class="wrap section"><p class="eyebrow">ZAKLJUČEK NAKUPA</p><h1>Blagajna<span class="dot">.</span></h1><div id="checkout"></div></main>
+  <footer id="site-footer"></footer>
+  <div id="dialogs"></div>
+  <div class="sr-only" id="announce" role="status"></div>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f5f5f2">
+  <meta name="description" content="RITEM. / Ulična oblačila. Predstavitvena trgovina sodobnih mestnih oblačil.">
+  <title>Ulična oblačila | RITEM.</title>
+  <link rel="icon" href="assets/ritem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body data-page="index">
+  <a class="skip" href="#vsebina">Preskoči na vsebino</a>
+  <header id="site-header"></header>
+  <main id="vsebina">
+<section class="campaign" aria-labelledby="campaign-title">
+  <img class="campaign-photo" src="assets/campaign.jpg" alt="Model v kobaltni vetrovki ob betonskem stopnišču" fetchpriority="high">
+  <div class="campaign-content"><p class="edition"><i></i> KOLEKCIJA 01 / MESTO V GIBANJU</p><h1 id="campaign-title">Ulica ima<br><em>svoj ritem.</em></h1><p class="campaign-note">Oblačila za mesto, ki nikoli ne stoji pri miru.</p><a class="button acid" href="trgovina.html">Razišči kolekcijo <span aria-hidden="true">↗</span></a></div>
+  <span class="campaign-edge" aria-hidden="true">LJUBLJANA / SI</span>
+</section>
+<nav class="category-rail" aria-label="Kategorije izdelkov"><a href="trgovina.html?kategorija=majice">Majice <span>↗</span></a><a href="trgovina.html?kategorija=kapucarji">Kapučarji <span>↗</span></a><a href="trgovina.html?kategorija=jakne">Jakne <span>↗</span></a><a href="trgovina.html?kategorija=hlace">Hlače <span>↗</span></a><a href="trgovina.html?kategorija=dodatki">Dodatki <span>↗</span></a></nav>
+<section class="section wrap"><div class="section-heading"><div><p class="eyebrow">MESTO V GIBANJU</p><h2>V ospredju.</h2></div><a class="text-link" href="trgovina.html">Vsi izdelki ↗</a></div><div class="products" id="featured"></div></section>
+<section class="home-look"><div class="home-look-media"><img src="assets/look-1.jpg" alt="Kobaltna vetrovka in črne cargo hlače" loading="lazy"><a class="hotspot" style="--x:53%;--y:38%" href="izdelek.html?id=prehod" aria-label="Oglej si vetrovko Prehod">+</a><a class="hotspot" style="--x:48%;--y:68%" href="izdelek.html?id=tir" aria-label="Oglej si cargo hlače Tir">+</a></div><div class="home-look-copy"><p class="eyebrow">LOOKBOOK</p><h2>Na terenu.</h2><p>Dva načina, kako nositi kolekcijo po mestu.</p><a class="button ink" href="kolekcije.html">Odpri lookbook ↗</a></div></section>
+<section class="wrap service-strip" aria-label="Dostava in vračila"><div><h2>Dostava po Sloveniji</h2><p>4,90 € na naročilo. Od 100 € po popustu je dostava brezplačna.</p></div><div><h2>Vračila v 14 dneh</h2><p>Prikaz pogojev za namen demonstracije trgovine.</p></div></section>
+</main>
+  <footer id="site-footer"></footer>
+  <div id="dialogs"></div>
+  <div class="sr-only" id="announce" role="status"></div>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f5f5f2">
+  <meta name="description" content="RITEM. / Izdelek. Predstavitvena trgovina sodobnih mestnih oblačil.">
+  <title>Izdelek | RITEM.</title>
+  <link rel="icon" href="assets/ritem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body data-page="izdelek">
+  <a class="skip" href="#vsebina">Preskoči na vsebino</a>
+  <header id="site-header"></header>
+  <main id="vsebina" class="wrap section" data-product><p><a class="text-link" href="trgovina.html">← Trgovina</a></p><div id="product"></div></main>
+  <footer id="site-footer"></footer>
+  <div id="dialogs"></div>
+  <div class="sr-only" id="announce" role="status"></div>
+</body>
+</html>
+
+import {byId} from './catalog.js';
+import {toggleFavorite, applyPromo, removePromo, changeQuantity} from './store.js';
+import {$, $$, announce, setChrome, updateChrome, openDrawer, renderDrawer, options, productUrl} from './ui.js';
+import {home, catalog, productPage, lookbook, favorites, cart, checkout} from './pages.js';
+
+const page = document.body.dataset.page;
+const routes = {index:home,trgovina:catalog,izdelek:productPage,kolekcije:lookbook,priljubljeni:favorites,kosarica:cart,blagajna:checkout};
+setChrome();
+routes[page]?.();
+updateChrome();
+
+window.addEventListener('ritem-change',(event) => {
+  const {detail} = event;
+  if (detail === 'favorites' || detail === 'restore') {
+    const focused = document.activeElement?.dataset.favorite;
+    const next = focused && $('#favorites [data-favorite]').filter((button) => button.dataset.favorite !== focused);
+    favorites();
+    if (page === 'priljubljeni' && focused) {
+      const buttons = $$('#favorites [data-favorite]');
+      (buttons.find((button) => button.dataset.favorite === next?.[0]?.dataset.favorite) || buttons[0] || $('#favorites a'))?.focus();
+    }
+  }
+  if (detail !== 'favorites') {
+    cart();
+    checkout();
+    if ($('#drawer').open) renderDrawer();
+  }
+  updateChrome();
+});
+document.addEventListener('click',(event) => {
+  const target = event.target.closest('button,a');
+  if (!target) return;
+  if (target.hasAttribute('data-open-cart') && page !== 'kosarica' && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+    event.preventDefault();
+    openDrawer();
+  }
+  if (target.hasAttribute('data-close')) target.closest('dialog').close();
+  if (target.dataset.favorite) {
+    const product = byId[target.dataset.favorite];
+    const on = toggleFavorite(product.id);
+    announce(on ? product.name + ' je na seznamu priljubljenih.' : product.name + ' je odstranjen s seznama priljubljenih.');
+  }
+  if (target.dataset.quick) {
+    const product = byId[target.dataset.quick];
+    const dialog = $('#quick-dialog');
+    $('#quick-content').innerHTML = '<p><a class="text-link" href="' + productUrl(product,target.dataset.color) + '">' + product.name + ' ↗</a></p><div class="quick-options"></div>';
+    options(product,$('.quick-options',dialog),target.dataset.color,{onAdd:() => { dialog.close(); openDrawer(); }});
+    dialog.showModal();
+  }
+  if (target.dataset.quantity) {
+    const {quantity:key,next} = target.dataset;
+    const container = target.closest('dialog') || $('#cart');
+    const wasRemove = Number(next) === 0;
+    const wasIncrease = target.textContent.trim() === '+';
+    changeQuantity(key,Number(next));
+    const eligible = $$('#cart [data-quantity]:not(:disabled),#drawer [data-quantity]:not(:disabled)',document).filter((button) => container.contains(button));
+    const same = eligible.filter((button) => button.dataset.quantity === key);
+    const control = same.find((button) => button.textContent.trim() === (wasIncrease ? '+' : '−')) || same[0] || eligible[0] || $('a.button',container);
+    if (control) control.focus();
+    announce(wasRemove ? 'Izdelek je odstranjen.' : 'Količina v košarici je posodobljena.');
+  }
+  if (target.hasAttribute('data-remove-promo')) {
+    removePromo();
+    $('#promo')?.focus();
+    announce('Promocijska koda je odstranjena.');
+  }
+});
+document.addEventListener('submit',(event) => {
+  if (event.target.id !== 'promo-form') return;
+  event.preventDefault();
+  if (applyPromo($('#promo').value)) {
+    $('[data-remove-promo]')?.focus();
+    announce('Promocijska koda je uporabljena.');
+  } else {
+    $('#promo-message').textContent = 'Koda ni veljavna. Preizkusi RITEM10.';
+  }
+});
+
+export const categories = {
+  majice: 'Majice', kapucarji: 'Kapučarji', jakne: 'Jakne in flisi', hlace: 'Hlače', dodatki: 'Dodatki'
+};
+export const colors = {
+  crna: ['Črna', '#27272a'], bela: ['Kremna', '#e7e1d3'], limeta: ['Limeta', '#c4d854'],
+  siva: ['Siva', '#b6b7b7'], kobalt: ['Kobaltna', '#2845e8'], olivna: ['Olivna', '#555b47']
+};
+const tops = ['XS', 'S', 'M', 'L', 'XL'];
+const pants = ['28', '30', '32', '34', '36'];
+const universal = ['Enotna'];
+const photo = (slug) => 'assets/' + slug + '.jpg';
+function color(color, image, stock, detail = image + '-detail') {
+  return { color, images: [photo(image), photo(detail)], stock };
+}
+function item(id, name, category, price, description, sizes, variants) {
+  return { id, name, category, price, description, sizes, variants };
+}
+
+export const products = [
+  item('prehod','Vetrovka Prehod','jakne',8900,'Lahka, prostorno krojena vetrovka iz najlona. Visok ovratnik in poševna žepa dopolnjujejo raven kroj.', tops, [color('kobalt','blue-shell',[0,4,5,4,2])]),
+  item('odmik','Kapučar Odmik','kapucarji',6900,'Mehak česan bombaž, spuščena ramena in prostoren sprednji žep.',tops,[color('siva','grey-hood',[2,3,7,5,0]),color('crna','black-hood',[1,4,4,3,1])]),
+  item('tir','Cargo hlače Tir','hlace',7900,'Ravne široke hlače iz ripstopa z velikimi žepi na stegnih.',pants,[color('crna','black-cargo',[0,4,6,3,1]),color('olivna','olive-cargo',[1,4,5,2,0])]),
+  item('nocni-signal','Kapa Nočni signal','dodatki',2900,'Šestdelna kapa iz spranega bombaža z ravnim ščitnikom in nastavljivim obsegom.',universal,[color('crna','black-cap',[7])]),
+  item('osnova','Majica Osnova','majice',3400,'Široka majica iz gostega bombažnega jerseya z rebrastim ovratnikom.',tops,[color('crna','black-tee',[2,4,6,4,2]),color('bela','white-tee',[1,3,4,5,0]),color('limeta','lime-tee',[0,2,4,2,1])]),
+  item('kanal','Torba Kanal','dodatki',4400,'Kompaktna torba iz ripstopa z nastavljivim pasom za nošenje čez ramo.',universal,[color('kobalt','blue-bag',[5])]),
+  item('odboj','Flis Odboj','jakne',7400,'Mehak flis s kratko zadrgo in visokim ovratnikom za hladnejša jutra.',tops,[color('kobalt','blue-fleece',[0,3,5,3,1])]),
+  item('podhod','Jakna Podhod','jakne',9400,'Matirana črna jakna s kovinskimi pritiskači, malce krajša v pasu.',tops,[color('crna','black-coach',[1,3,2,3,0])]),
+  item('beton','Kapučar Beton','kapucarji',7200,'Svetel kapučar iz težjega frotirja s širokimi rokavi in dvojno kapuco.',tops,[color('siva','grey-hood',[1,2,5,3,0])]),
+  item('utrip','Majica Utrip','majice',3600,'Kompaktna bombažna majica v živahni limetni barvi. Raven, sproščen kroj.',tops,[color('limeta','lime-tee',[1,3,6,3,0])]),
+  item('obvoz','Hlače Obvoz','hlace',8200,'Olivne cargo hlače z ojačitvami na kolenih in prostornimi žepi.',pants,[color('olivna','olive-cargo',[1,3,4,2,0])]),
+  item('prazna-linija','Majica Prazna linija','majice',3800,'Kremasta majica iz težjega jerseya. Čist zaključek in dovolj prostora za gibanje.',tops,[color('bela','white-tee',[0,3,4,4,1])])
+];
+
+export const byId = Object.fromEntries(products.map((product) => [product.id, product]));
+export const featured = ['prehod','odmik','tir','nocni-signal'];
+export const looks = [
+  { title: 'Betonski prehod', image: 'assets/look-1.jpg', alt: 'Kobaltna vetrovka, črne cargo hlače in kapa ob betonskih stopnicah',
+    points: [['prehod',52,38],['tir',55,65],['nocni-signal',51,12]] },
+  { title: 'Pod mestom', image: 'assets/look-2.jpg', alt: 'Siv kapučar, olivne hlače in kobaltna torba v mestnem podhodu',
+    points: [['beton',56,29],['obvoz',54,66],['kanal',46,42]] }
+];
+export const money = (cents) => new Intl.NumberFormat('sl-SI', { style: 'currency', currency: 'EUR' }).format(cents / 100);
+export const variant = (product, color) => product?.variants.find((option) => option.color === color);
+export const stock = (id, color, size) => {
+  const product = byId[id];
+  return variant(product, color)?.stock[product.sizes.indexOf(size)] || 0;
+};
+
+import {byId, products, categories, colors, featured, looks, money, variant} from './catalog.js';
+import {state, totals, completeOrder} from './store.js';
+import {$, $$, card, empty, shopLink, options, productUrl, cartLines, summary} from './ui.js';
+
+const normalized = (text) => text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u00ad]/g,'');
+const sizes = ['XS','S','M','L','XL','28','30','32','34','36','Enotna'];
+const sorters = {
+  'price-asc': (a,b) => a.price - b.price,
+  'price-desc': (a,b) => b.price - a.price,
+  name: (a,b) => a.name.localeCompare(b.name,'sl')
+};
+function checkboxes(name, legend, values, className = '') {
+  return `<fieldset><legend>${legend}</legend><div class="filter-checks ${className}">${Object.entries(values).map(([id,label]) => `<label><input type="checkbox" name="${name}" value="${id}">${label}</label>`).join('')}</div></fieldset>`;
+}
+function getProduct(id) {
+  return Object.hasOwn(byId,id) ? byId[id] : undefined;
+}
+export function home() {
+  $('#featured').innerHTML = featured.map((id) => card(byId[id])).join('');
+}
+export function catalog() {
+  const panel = $('#filter-panel');
+  const form = $('#filters');
+  const search = $('#iskanje');
+  const sort = $('#sort');
+  const results = $('#catalog');
+  const count = $('#result-count');
+  const selected = (name) => $$('[name="' + name + '"]:checked',form).map((node) => node.value);
+  const number = (name) => form.elements[name].valueAsNumber;
+  const mobile = matchMedia('(max-width: 690px)');
+  const setPanel = () => { panel.open = !mobile.matches; };
+  setPanel();
+  mobile.addEventListener('change',setPanel);
+  form.innerHTML = checkboxes('kategorija','Kategorija',categories,'categories')
+    + '<fieldset><legend>Cena (€)</legend><div class="price-fields"><label>Od<input type="number" min="0" max="200" name="od" inputmode="decimal"></label><label>Do<input type="number" min="0" max="200" name="do" inputmode="decimal"></label></div></fieldset>'
+    + checkboxes('velikost','Velikost',Object.fromEntries(sizes.map((size) => [size,size])))
+    + checkboxes('barva','Barva',Object.fromEntries(Object.entries(colors).map(([id,[label]]) => [id,label])))
+    + '<button type="button" class="button outline" data-clear>Počisti filtre</button>';
+  function restore() {
+    const params = new URLSearchParams(location.search);
+    search.value = params.get('q') || '';
+    sort.value = Object.hasOwn(sorters,params.get('sort')) ? params.get('sort') : '';
+    for (const name of ['od','do']) form.elements[name].value = params.get(name) || '';
+    for (const input of $$('input[type=checkbox]',form)) input.checked = params.getAll(input.name).includes(input.value);
+  }
+  function draw(updateUrl = true) {
+    const terms = normalized(search.value.trim()).split(/\s+/).filter(Boolean);
+    const group = selected('kategorija');
+    const chosenSizes = selected('velikost');
+    const chosenColors = selected('barva');
+    const min = number('od');
+    const max = number('do');
+    const matches = [];
+    for (const product of products) {
+      const haystack = normalized(product.name + ' ' + categories[product.category]);
+      if (!terms.every((term) => haystack.includes(term)) || (group.length && !group.includes(product.category))
+        || (Number.isFinite(min) && product.price < min * 100) || (Number.isFinite(max) && product.price > max * 100)) continue;
+      const available = product.variants.find((entry) => (!chosenColors.length || chosenColors.includes(entry.color))
+        && (!chosenSizes.length || product.sizes.some((size,index) => chosenSizes.includes(size) && entry.stock[index] > 0)));
+      if (available) matches.push(product);
+    }
+    if (sort.value) matches.sort(sorters[sort.value]);
+    count.textContent = 'Zadetki: ' + matches.length;
+    results.classList.toggle('is-empty',!matches.length);
+    results.innerHTML = matches.length ? matches.map((product) => {
+      const preferred = chosenColors.length ? product.variants.find((entry) => chosenColors.includes(entry.color)
+        && (!chosenSizes.length || product.sizes.some((size,index) => chosenSizes.includes(size) && entry.stock[index] > 0))) : null;
+      return card(product,preferred?.color);
+    }).join('') : empty('Brez zadetkov.','Poskusi z drugim iskalnim izrazom ali odstrani katerega od filtrov.','<button class="button outline" data-clear type="button">Počisti filtre</button>');
+    if (!updateUrl) return;
+    const params = new URLSearchParams();
+    for (const [name,value] of [['q',search.value.trim()],['sort',sort.value],['od',form.elements.od.value],['do',form.elements.do.value]]) {
+      if (value) params.set(name,value);
+    }
+    for (const name of ['kategorija','barva','velikost']) for (const value of selected(name)) params.append(name,value);
+    history.replaceState(null,'',location.pathname + (params.size ? '?' + params : ''));
+  }
+  function clear(event) {
+    if (!event.target.closest('[data-clear]')) return;
+    search.value = '';
+    sort.value = '';
+    form.reset();
+    draw();
+    if (results.contains(event.target) || !event.target.isConnected) search.focus();
+  }
+  restore();
+  draw(false);
+  form.addEventListener('input',draw);
+  search.addEventListener('input',draw);
+  sort.addEventListener('change',draw);
+  $('.shop').addEventListener('click',clear);
+  window.addEventListener('popstate',() => { restore(); draw(false); });
+}
+export function productPage() {
+  const params = new URLSearchParams(location.search);
+  const product = getProduct(params.get('id'));
+  const root = $('#product');
+  if (!product) {
+    root.innerHTML = '<h1>Izdelek ni najden<span class="dot">.</span></h1>' + empty('Tega izdelka ni v katalogu.','Izberi drug kos iz kolekcije.',shopLink);
+    return;
+  }
+  const initialColor = params.get('barva');
+  const first = (variant(product,initialColor) || product.variants[0]).images[0];
+  const similar = [...products.filter((item) => item.category === product.category && item.id !== product.id),
+    ...products.filter((item) => item.category !== product.category)].slice(0,4);
+  document.title = product.name + ' | RITEM.';
+  root.innerHTML = `<div class="detail-grid"><div class="gallery"><img class="gallery-main" src="${first}" alt="${product.name}" width="520" height="520"><div class="gallery-thumbs" aria-label="Pogledi izdelka"></div></div><div class="item-copy">
+  <p class="eyebrow">${categories[product.category]}</p><h1>${product.name}<span class="dot">.</span></h1><p class="item-price price">${money(product.price)}</p><p class="description">${product.description}</p><div id="item-options"></div></div></div>
+  <section><div class="section-heading"><h2>Še iz kolekcije.</h2><a class="text-link" href="trgovina.html">Vsi izdelki ↗</a></div><div class="products">${similar.map((item) => card(item)).join('')}</div></section>`;
+  options(product,$('#item-options'),initialColor,{galleryHost:$('.gallery',root)});
+}
+export function lookbook() {
+  const root = $('#looks');
+  root.innerHTML = looks.map((look,index) => `<article><div class="look-media"><img src="${look.image}" alt="${look.alt}" width="850" height="850">
+  ${look.points.map(([id,x,y]) => `<button class="hotspot" type="button" data-spot="${id}" style="--x:${x}%;--y:${y}%" aria-pressed="false" aria-label="${byId[id].name}" aria-controls="look-${index}">+</button>`).join('')}</div>
+  <div class="look-heading"><span class="eyebrow">VIDEZ 0${index + 1}</span><h2>${look.title}</h2></div>
+  <div class="look-selection" id="look-${index}" aria-live="polite"><p>Izberi točko na fotografiji.</p></div></article>`).join('');
+  root.addEventListener('click',(event) => {
+    const button = event.target.closest('[data-spot]');
+    if (!button) return;
+    const article = button.closest('article');
+    const item = byId[button.dataset.spot];
+    for (const node of $$('[data-spot]',article)) node.setAttribute('aria-pressed',node === button);
+    $('.look-selection',article).innerHTML = `<img src="${item.variants[0].images[0]}" alt="" width="68" height="68"><div><a class="text-link" href="${productUrl(item)}">${item.name} ↗</a><p>${money(item.price)}</p></div>`;
+  });
+}
+export function favorites() {
+  const root = $('#favorites');
+  if (!root) return;
+  root.innerHTML = state.favorites.length ? '<div class="products">' + state.favorites.map((id) => card(byId[id])).join('') + '</div>'
+    : empty('Seznam je prazen.','Pritisni srce pri kosu, ki ga želiš shraniti.',shopLink);
+}
+export function cart() {
+  const root = $('#cart');
+  if (!root) return;
+  root.innerHTML = state.cart.length
+    ? '<div class="cart-layout"><div aria-label="Izdelki v košarici">' + cartLines() + '</div>' + summary({promo:true,link:true}) + '</div>'
+    : empty('Košarica je prazna.','Izberi oblačila ali dodatke iz kolekcije.',shopLink);
+}
+let ordered = false;
+export function checkout() {
+  const root = $('#checkout');
+  if (!root || ordered) return;
+  if (!state.cart.length) {
+    root.innerHTML = empty('Košarica je prazna.','Pred zaključkom nakupa izberi vsaj en kos.',shopLink);
+    return;
+  }
+  if ($('#checkout-form',root)) {
+    $('.summary-card',root).outerHTML = summary();
+    $('.checkout-lines',root).innerHTML = checkoutLines();
+    return;
+  }
+  root.innerHTML = `<div class="cart-layout"><form id="checkout-form" class="form-box"><h2>Podatki za dostavo</h2>
+  <p>Za preizkus uporabi izmišljene podatke. Obrazec se ne pošlje.</p><div class="form-fields">
+  <label>Ime<input name="first" autocomplete="given-name" required maxlength="70"></label>
+  <label>Priimek<input name="last" autocomplete="family-name" required maxlength="70"></label>
+  <label>E-pošta<input name="email" type="email" autocomplete="email" required maxlength="120"></label>
+  <label>Ulica in hišna številka<input name="street" autocomplete="street-address" required maxlength="140"></label>
+  <label>Poštna številka<input name="zip" autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" title="Vnesi štiri števke" required></label>
+  <label>Kraj<input name="city" autocomplete="address-level2" required maxlength="70"></label></div>
+  <p><strong>Država dostave</strong> Slovenija</p>
+  <div class="checkout-method"><h3>Demonstracijsko naročilo</h3><p>Za prikaz potrditve plačilni podatki niso potrebni.</p>
+  <button class="button ink" type="submit">Potrdi demonstracijsko naročilo ↗</button></div></form>
+  <div>${summary()}<ul class="checkout-lines">${checkoutLines()}</ul></div></div>`;
+  $('#checkout-form',root).addEventListener('submit',(event) => {
+    event.preventDefault();
+    const form = event.target;
+    for (const name of ['first','last','street','city']) {
+      if (!form.elements[name].value.trim()) {
+        form.elements[name].setCustomValidity('Vnesi podatek.');
+        form.elements[name].reportValidity();
+        return;
+      }
+    }
+    if (!state.cart.length) return;
+    const {total} = totals();
+    const lines = checkoutLines();
+    const reference = 'RIT-' + Math.random().toString(36).slice(2,8).toUpperCase();
+    ordered = true;
+    completeOrder();
+    root.innerHTML = `<section class="confirmation" tabindex="-1"><h2>Demonstracijsko naročilo je potrjeno.</h2><p>Oznaka ${reference}</p><ul>${lines}</ul><p><strong>Skupaj ${money(total)}</strong></p><p>Podatki niso bili poslani. Plačilo ni bilo izvedeno.</p>${shopLink}</section>`;
+    $('.confirmation',root).focus();
+  });
+  $('#checkout-form',root).addEventListener('input',(event) => event.target.setCustomValidity?.(''));
+}
+function checkoutLines() {
+  return state.cart.map(({id,color,size,qty}) => `<li>${qty} × ${byId[id].name} / ${colors[color][0]} / ${size}</li>`).join('');
+}
+
+import {byId, stock} from './catalog.js';
+const key = 'ritem-shop-v1';
+export const PROMO = 'RITEM10';
+export const FREE_SHIPPING = 10000;
+const empty = () => ({ cart: [], favorites: [], promo: false });
+function read() {
+  try {
+    const data = JSON.parse(localStorage.getItem(key));
+    if (!data) return empty();
+    const cart = (Array.isArray(data.cart) ? data.cart : []).filter((line) => line && Number.isInteger(line.qty) && line.qty > 0 && stock(line.id,line.color,line.size))
+      .map((line) => ({ id:line.id, color:line.color, size:line.size, qty:Math.min(line.qty,stock(line.id,line.color,line.size)) }));
+    const unique = new Map(cart.map((line) => [lineKey(line), line]));
+    const favorites = (Array.isArray(data.favorites) ? data.favorites : []).filter((id) => Object.hasOwn(byId, id));
+    return { cart:[...unique.values()], favorites:[...new Set(favorites)], promo:data.promo === true };
+  } catch { return empty(); }
+}
+export const lineKey = ({id,color,size}) => [id,color,size].join(':');
+export let state = read();
+function save(kind) {
+  try { localStorage.setItem(key,JSON.stringify(state)); } catch {}
+  window.dispatchEvent(new CustomEvent('ritem-change',{detail:kind}));
+}
+window.addEventListener('storage',(event) => {
+  if (event.key === key || event.key === null) {
+    state = read();
+    window.dispatchEvent(new CustomEvent('ritem-change',{detail:'restore'}));
+  }
+});
+export function toggleFavorite(id) {
+  if (!Object.hasOwn(byId,id)) return false;
+  const on = !state.favorites.includes(id);
+  state.favorites = on ? [...state.favorites,id] : state.favorites.filter((entry) => entry !== id);
+  save('favorites');
+  return on;
+}
+export function cartQuantity(id,color,size) {
+  return state.cart.find((line) => lineKey(line) === lineKey({id,color,size}))?.qty || 0;
+}
+export function addToCart(id,color,size) {
+  const maximum = stock(id,color,size);
+  const current = cartQuantity(id,color,size);
+  if (!maximum || current >= maximum) return false;
+  const line = state.cart.find((entry) => lineKey(entry) === lineKey({id,color,size}));
+  if (line) line.qty++;
+  else state.cart.push({id,color,size,qty:1});
+  save('cart');
+  return true;
+}
+export function changeQuantity(key, qty) {
+  const line = state.cart.find((entry) => lineKey(entry) === key);
+  if (!line || !Number.isInteger(qty)) return;
+  if (qty <= 0) state.cart = state.cart.filter((entry) => entry !== line);
+  else line.qty = Math.min(qty,stock(line.id,line.color,line.size));
+  if (!state.cart.length) state.promo = false;
+  save('cart');
+}
+export function applyPromo(code) {
+  if (code.trim().toUpperCase() !== PROMO || !state.cart.length) return false;
+  state.promo = true;
+  save('cart');
+  return true;
+}
+export function removePromo() {
+  state.promo = false;
+  save('cart');
+}
+export function totals() {
+  const subtotal = state.cart.reduce((sum,line) => sum + line.qty * byId[line.id].price,0);
+  const discount = state.promo ? Math.round(subtotal / 10) : 0;
+  const shipping = subtotal && subtotal - discount < FREE_SHIPPING ? 490 : 0;
+  return {subtotal,discount,shipping,total:subtotal - discount + shipping};
+}
+export function completeOrder() {
+  state.cart = [];
+  state.promo = false;
+  save('order');
+}
+
+import {byId, colors, money, stock, variant} from './catalog.js';
+import {state, lineKey, cartQuantity, totals, FREE_SHIPPING, PROMO, addToCart} from './store.js';
+
+export const $ = (selector, root = document) => root.querySelector(selector);
+export const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+const paths = {
+  heart:'M20.8 8.6c0 3.8-8.8 9.1-8.8 9.1S3.2 12.4 3.2 8.6a4.5 4.5 0 0 1 8.8-1.3 4.5 4.5 0 0 1 8.8 1.3Z',
+  bag:'M5 8h14l1.5 12h-17L5 8Zm4 1V6a3 3 0 0 1 6 0v3',
+  menu:'M3 8h18M3 16h18', close:'m6 6 12 12M18 6 6 18'
+};
+export const icon = (name) => '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="' + paths[name] + '"/></svg>';
+export const productUrl = (product, color) => 'izdelek.html?id=' + product.id + (color ? '&amp;barva=' + color : '');
+export function announce(message) { $('#announce').textContent = message; }
+const chip = (color) => '<i class="chip" aria-hidden="true" style="--swatch:' + colors[color][1] + '"></i>';
+export function favoriteButton(product) {
+  return `<button class="icon-button favorite" type="button" data-favorite="${product.id}" aria-pressed="${state.favorites.includes(product.id)}" aria-label="Priljubljeni: ${product.name}">${icon('heart')}</button>`;
+}
+export function card(product, preferredColor) {
+  const view = variant(product,preferredColor) || product.variants[0];
+  const href = productUrl(product, preferredColor);
+  return `<article class="product-card"><div class="card-media"><a href="${href}"><img src="${view.images[0]}" alt="${product.name}, ${colors[view.color][0].toLowerCase()}" loading="lazy" width="520" height="520"></a>${favoriteButton(product)}</div>
+  <div class="card-meta"><h3><a href="${href}">${product.name}</a></h3><p class="price">${money(product.price)}</p></div>
+  <div class="card-foot"><span class="card-colors" aria-label="Barve: ${product.variants.map(({color}) => colors[color][0]).join(', ')}">${product.variants.map(({color}) => chip(color)).join('')}</span><button type="button" class="quick" data-quick="${product.id}" data-color="${view.color}">Hitri nakup <span aria-hidden="true">+</span></button></div></article>`;
+}
+export function empty(title, detail, action = '') {
+  return `<div class="empty"><h2>${title}</h2><p>${detail}</p>${action}</div>`;
+}
+export const shopLink = '<a class="button ink" href="trgovina.html">V trgovino ↗</a>';
+const mark = '<a class="wordmark" href="index.html" aria-label="RITEM. Domov">RITEM<b>.</b></a>';
+const current = (page) => page === document.body.dataset.page ? ' aria-current="page"' : '';
+export function setChrome() {
+  $('#site-header').innerHTML = `<div class="store-note">Brezplačna dostava po Sloveniji od ${money(FREE_SHIPPING)}</div>
+  <div class="site-nav wrap"><button type="button" class="icon-button nav-menu" aria-label="Meni" aria-controls="primary-nav" aria-expanded="false">${icon('menu')}</button>
+  <nav class="nav-links" id="primary-nav" aria-label="Glavna navigacija"><a href="trgovina.html"${current('trgovina')}>Trgovina</a><a href="kolekcije.html"${current('kolekcije')}>Lookbook</a></nav>
+  ${mark}<div class="nav-actions"><a href="priljubljeni.html" aria-label="Priljubljeni"${current('priljubljeni')}>${icon('heart')}<span class="label">Priljubljeni</span><span id="favorite-count" aria-hidden="true"></span></a>
+  <a href="kosarica.html" data-open-cart aria-label="Košarica"${current('kosarica')}>${icon('bag')}<span class="label">Košarica</span><span id="cart-count" aria-hidden="true">0</span></a></div></div>`;
+  $('#site-footer').innerHTML = `<div class="site-footer inverse"><div class="wrap"><div class="footer-row">${mark}<nav aria-label="Navigacija v nogi"><a href="trgovina.html">Trgovina</a><a href="kolekcije.html">Lookbook</a><a href="priljubljeni.html">Priljubljeni</a><a href="kosarica.html">Košarica</a></nav></div><p>Predstavitveni projekt spletnega oblikovanja.</p></div></div>`;
+  $('#dialogs').innerHTML = `<dialog class="drawer" id="drawer" aria-labelledby="drawer-title"><div class="dialog-inner"><div class="dialog-heading"><h2 id="drawer-title">Košarica<span class="dot">.</span></h2><button class="icon-button" data-close aria-label="Zapri košarico">${icon('close')}</button></div><div class="drawer-cart"></div></div></dialog>
+  <dialog class="quick-dialog" id="quick-dialog" aria-labelledby="quick-title"><div class="dialog-inner"><div class="dialog-heading"><h2 id="quick-title">Hitri nakup</h2><button class="icon-button" data-close aria-label="Zapri hitri nakup">${icon('close')}</button></div><div id="quick-content"></div></div></dialog>`;
+  const menu = $('.nav-menu');
+  const nav = $('#primary-nav');
+  const toggleMenu = (on) => {
+    menu.setAttribute('aria-expanded',on);
+    nav.classList.toggle('is-open',on);
+  };
+  menu.addEventListener('click',() => toggleMenu(menu.getAttribute('aria-expanded') !== 'true'));
+  document.addEventListener('keydown',(event) => {
+    if (event.key === 'Escape' && nav.classList.contains('is-open')) { toggleMenu(false); menu.focus(); }
+  });
+  for (const dialog of $$('dialog')) {
+    dialog.addEventListener('click',(event) => {
+      if (event.target === dialog) {
+        const rect = dialog.getBoundingClientRect();
+        if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+      }
+    });
+  }
+}
+export function updateChrome() {
+  const count = state.cart.reduce((sum,line) => sum + line.qty,0);
+  $('#cart-count').textContent = count;
+  $('[data-open-cart]').setAttribute('aria-label','Košarica (' + count + ')');
+  $('#favorite-count').textContent = state.favorites.length || '';
+  for (const button of $$('[data-favorite]')) button.setAttribute('aria-pressed',state.favorites.includes(button.dataset.favorite));
+}
+export function cartLines() {
+  return state.cart.map((line) => {
+    const {id,color,size,qty} = line;
+    const product = byId[id];
+    const key = lineKey(line);
+    return `<article class="cart-line"><a href="${productUrl(product,color)}"><img src="${variant(product,color).images[0]}" alt="${product.name}" width="520" height="520"></a>
+    <div><h3><a href="${productUrl(product,color)}">${product.name}</a></h3><p>${colors[color][0]} / ${size}</p>
+    <div class="quantity" aria-label="Količina"><button type="button" data-quantity="${key}" data-next="${qty - 1}" aria-label="Zmanjšaj količino za ${product.name}" ${qty <= 1 ? 'disabled' : ''}>−</button><output aria-label="Količina">${qty}</output><button type="button" data-quantity="${key}" data-next="${qty + 1}" aria-label="Povečaj količino za ${product.name}" ${qty >= stock(id,color,size) ? 'disabled' : ''}>+</button></div><br><button class="remove" type="button" data-quantity="${key}" data-next="0" aria-label="Odstrani: ${product.name}">Odstrani</button></div><span class="price">${money(qty * product.price)}</span></article>`;
+  }).join('');
+}
+export function summary({ promo = false, link = false } = {}) {
+  const {subtotal,discount,shipping,total} = totals();
+  const toFree = Math.max(0,FREE_SHIPPING - subtotal + discount);
+  return `<aside class="summary-card" aria-label="Povzetek nakupa"><h2>Povzetek.</h2><dl>
+  <div><dt>Izdelki</dt><dd data-subtotal>${money(subtotal)}</dd></div>${discount ? '<div><dt>Popust</dt><dd data-discount>−' + money(discount) + '</dd></div>' : ''}
+  <div><dt>Dostava</dt><dd data-shipping>${shipping ? money(shipping) : 'Brezplačno'}</dd></div><div class="total"><dt>Skupaj</dt><dd data-total>${money(total)}</dd></div></dl>
+  <p>${toFree ? 'Do brezplačne dostave manjka ' + money(toFree) + '.' : 'Tvoje naročilo vključuje brezplačno dostavo.'}</p>
+  ${promo ? state.promo ? '<p>Koda ' + PROMO + ' je uporabljena.</p><button class="remove" type="button" data-remove-promo>Odstrani kodo</button>' : '<form id="promo-form"><label for="promo">Promocijska koda</label><div class="promo-row"><input id="promo" name="promo" type="text" required autocomplete="off" placeholder="' + PROMO + '"><button>Uporabi</button></div><p class="form-msg" id="promo-message" role="status"></p></form>' : ''}
+  ${link ? '<a class="button ink" href="blagajna.html">Na blagajno ↗</a>' : ''}</aside>`;
+}
+export function renderDrawer() {
+  $('.drawer-cart').innerHTML = state.cart.length ? cartLines() + '<p><strong>Skupaj z dostavo ' + money(totals().total) + '</strong></p><a class="button ink" href="kosarica.html">Poglej košarico ↗</a>' : '<p>Košarica je prazna.</p>' + shopLink;
+}
+export function openDrawer() {
+  renderDrawer();
+  if (!$('#drawer').open) $('#drawer').showModal();
+}
+export function options(product, host, initialColor, { galleryHost, onAdd } = {}) {
+  let color = variant(product,initialColor)?.color || product.variants[0].color;
+  let size = product.sizes.length === 1 ? product.sizes[0] : '';
+  let photoIndex = 0;
+  let added = false;
+  function showGallery() {
+    if (!galleryHost) return;
+    const { images } = variant(product,color);
+    const alt = product.name + ', ' + colors[color][0].toLowerCase();
+    $('.gallery-main',galleryHost).src = images[photoIndex];
+    $('.gallery-main',galleryHost).alt = alt + (photoIndex ? ' – podrobnost' : '');
+    $('.gallery-thumbs',galleryHost).innerHTML = images.map((path,index) => `<button type="button" data-photo="${index}" aria-pressed="${index === photoIndex}" aria-label="${index ? 'Podrobnost' : 'Celoten izdelek'}"><img src="${path}" alt="" width="520" height="520"></button>`).join('');
+  }
+  function draw(focus) {
+    const remaining = size ? stock(product.id,color,size) - cartQuantity(product.id,color,size) : 0;
+    const last = remaining > 0 && remaining <= 2;
+    const info = size ? remaining > 0 ? (last ? 'Na voljo samo še ' + remaining + '.' : 'Na zalogi.') : 'Ta kombinacija ni več na voljo.' : 'Izberi velikost. Prečrtane velikosti niso na voljo.';
+    host.innerHTML = `<div class="options">
+    <fieldset class="option-group"><legend>Barva</legend><div class="option-list">${product.variants.map((entry) => `<button type="button" data-option="color" data-value="${entry.color}" aria-pressed="${entry.color === color}">${chip(entry.color)}${colors[entry.color][0]}</button>`).join('')}</div></fieldset>
+    <fieldset class="option-group"><legend>Velikost</legend><div class="option-list">${product.sizes.map((entry) => `<button type="button" data-option="size" data-value="${entry}" aria-pressed="${entry === size}" ${stock(product.id,color,entry) ? '' : 'disabled'}>${entry}</button>`).join('')}</div></fieldset>
+    <p class="option-status" role="status">${info}</p></div>
+    <div class="item-actions"><button class="button ink" data-add type="button" ${remaining < 1 ? 'disabled' : ''}>${added ? 'Dodano v košarico' : 'Dodaj v košarico'} <span aria-hidden="true">↗</span></button>${favoriteButton(product)}</div>`;
+    if (focus) ($$(focus,host).find((button) => !button.disabled) || $('button:not(:disabled)',host))?.focus();
+  }
+  host.addEventListener('click',(event) => {
+    const choice = event.target.closest('[data-option]');
+    if (choice) {
+      added = false;
+      if (choice.dataset.option === 'color') {
+        color = choice.dataset.value;
+        if (!stock(product.id,color,size)) size = product.sizes.length === 1 ? product.sizes[0] : '';
+        photoIndex = 0;
+        showGallery();
+      } else size = choice.dataset.value;
+      draw('[data-value="' + choice.dataset.value + '"]');
+    }
+    if (event.target.closest('[data-add]') && addToCart(product.id,color,size)) {
+      added = true;
+      draw('[data-add]');
+      announce(product.name + ' je dodan v košarico.');
+      onAdd?.();
+    }
+  });
+  galleryHost?.addEventListener('click',(event) => {
+    const button = event.target.closest('[data-photo]');
+    if (!button) return;
+    photoIndex = Number(button.dataset.photo);
+    showGallery();
+    $('[data-photo="' + photoIndex + '"]',galleryHost)?.focus();
+  });
+  window.addEventListener('ritem-change',(event) => {
+    if (host.isConnected && event.detail === 'restore') draw();
+  });
+  showGallery();
+  draw();
+}
+
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f5f5f2">
+  <meta name="description" content="RITEM. / Lookbook. Predstavitvena trgovina sodobnih mestnih oblačil.">
+  <title>Lookbook | RITEM.</title>
+  <link rel="icon" href="assets/ritem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body data-page="kolekcije">
+  <a class="skip" href="#vsebina">Preskoči na vsebino</a>
+  <header id="site-header"></header>
+  <main id="vsebina" class="wrap section look-page"><p class="eyebrow">KOLEKCIJA 01 / MESTO V GIBANJU</p><h1>Na terenu<span class="dot">.</span></h1><p class="intro">Dva videza za mestne poti. Izberi označeno točko in si oglej kos iz kolekcije.</p><div id="looks" class="looks"></div></main>
+  <footer id="site-footer"></footer>
+  <div id="dialogs"></div>
+  <div class="sr-only" id="announce" role="status"></div>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f5f5f2">
+  <meta name="description" content="RITEM. / Košarica. Predstavitvena trgovina sodobnih mestnih oblačil.">
+  <title>Košarica | RITEM.</title>
+  <link rel="icon" href="assets/ritem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body data-page="kosarica">
+  <a class="skip" href="#vsebina">Preskoči na vsebino</a>
+  <header id="site-header"></header>
+  <main id="vsebina" class="wrap section"><p class="eyebrow">TVOJ IZBOR</p><h1>Košarica<span class="dot">.</span></h1><div id="cart"></div></main>
+  <footer id="site-footer"></footer>
+  <div id="dialogs"></div>
+  <div class="sr-only" id="announce" role="status"></div>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f5f5f2">
+  <meta name="description" content="RITEM. / Priljubljeni. Predstavitvena trgovina sodobnih mestnih oblačil.">
+  <title>Priljubljeni | RITEM.</title>
+  <link rel="icon" href="assets/ritem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body data-page="priljubljeni">
+  <a class="skip" href="#vsebina">Preskoči na vsebino</a>
+  <header id="site-header"></header>
+  <main id="vsebina" class="wrap section"><p class="eyebrow">TVOJ IZBOR</p><h1>Priljubljeni<span class="dot">.</span></h1><div id="favorites"></div></main>
+  <footer id="site-footer"></footer>
+  <div id="dialogs"></div>
+  <div class="sr-only" id="announce" role="status"></div>
+</body>
+</html>
+
+:root {
+  color-scheme: light;
+  --ink:#1b1b1b; --paper:#f5f5f2; --blue:#2845e8; --acid:#d6fa48;
+  --line:#d4d4d4; --muted:#53534f; --unit:clamp(16px,4.15vw,72px);
+  font-family:Arial, Helvetica, sans-serif; color:var(--ink); background:var(--paper);
+  line-height:1.45; font-synthesis:none;
+}
+*,*::before,*::after { box-sizing:border-box; }
+body { margin:0; min-height:100svh; display:flex; flex-direction:column; }
+#site-footer { margin-top:auto; }
+body:has(dialog[open]) { overflow:hidden; }
+img { display:block; width:100%; height:auto; }
+button,input,select { font:inherit; }
+a { color:inherit; }
+button { color:inherit; cursor:pointer; }
+button:disabled { cursor:not-allowed; }
+button[aria-pressed],summary { touch-action:manipulation; }
+:focus-visible { outline:3px solid var(--blue); outline-offset:3px; }
+.campaign :focus-visible,.inverse :focus-visible { outline-color:var(--acid); }
+[hidden] { display:none !important; }
+.sr-only,.skip:not(:focus) { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+.skip:focus { position:fixed; z-index:20; top:8px; left:8px; background:var(--acid); padding:12px; }
+.wrap { width:min(1500px,100%); margin-inline:auto; padding-inline:max(var(--unit),env(safe-area-inset-left)) max(var(--unit),env(safe-area-inset-right)); }
+.section { padding-block:clamp(35px,5vw,84px); }
+h1,h2,h3,p { margin:0; }
+h1,h2 { font-weight:800; letter-spacing:-.043em; line-height:.97; }
+h1 { font-size:clamp(3.2rem,7.05vw,7.4rem); overflow-wrap:anywhere; }
+h2 { font-size:clamp(2rem,4.2vw,4.4rem); }
+h3 { line-height:1.15; }
+.eyebrow,.edition { font-family:Consolas,'Courier New',monospace; text-transform:uppercase; font-weight:700; font-size:.78rem; letter-spacing:.075em; }
+.eyebrow { color:#233acb; margin-bottom:13px; }
+.dot { color:var(--blue); }
+.intro { max-width:42ch; margin-top:20px; font-size:1.13rem; }
+.text-link { text-underline-offset:4px; font-weight:700; }
+.text-link:hover { color:var(--blue); }
+.button { display:inline-flex; align-items:center; justify-content:space-between; gap:28px; min-height:46px; padding:10px 16px; border:1px solid currentColor; text-decoration:none; text-align:left; font-size:.94rem; font-weight:700; transition:background .18s,color .18s,border-color .18s; }
+.button.ink { color:var(--paper); background:var(--ink); border-color:var(--ink); }
+.button.ink:hover { color:white; background:var(--blue); border-color:var(--blue); }
+.button.acid { background:var(--acid); border-color:var(--acid); color:var(--ink); }
+.button.acid:hover { background:white; border-color:white; }
+.button.outline { background:transparent; color:var(--ink); }
+.button.outline:hover { background:var(--ink); color:var(--paper); }
+.button:disabled { opacity:.48; }
+.store-note { display:flex; align-items:center; justify-content:center; min-height:32px; padding:5px var(--unit); background:var(--blue); color:white; font-size:.74rem; font-weight:700; text-align:center; letter-spacing:.045em; }
+.site-nav { min-height:73px; display:grid; grid-template-columns:1fr auto 1fr; gap:18px; align-items:center; }
+.nav-links,.nav-actions { display:flex; align-items:center; gap:clamp(8px,2.1vw,36px); }
+.nav-links a,.nav-actions a { display:inline-flex; align-items:center; min-height:44px; text-decoration:none; font-size:.9rem; font-weight:700; }
+.nav-links a[aria-current],.nav-links a:hover { color:var(--blue); }
+.nav-actions { justify-self:end; gap:12px; }
+.nav-actions a { gap:5px; }
+.nav-actions a:hover { color:var(--blue); }
+.wordmark { display:inline-block; text-decoration:none; font-weight:900; font-size:clamp(1.95rem,3.3vw,3rem); line-height:.86; letter-spacing:-.065em; white-space:nowrap; }
+.wordmark b { color:var(--blue); }
+.icon { width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:1.65; stroke-linecap:round; stroke-linejoin:round; flex:none; }
+.icon-button { display:inline-grid; place-items:center; min-width:44px; min-height:44px; border:1px solid var(--line); background:var(--paper); }
+.icon-button:hover { border-color:var(--ink); }
+.nav-menu { display:none; }
+.campaign { min-height:clamp(560px,49vw,780px); display:grid; align-items:end; position:relative; isolation:isolate; color:var(--paper); background:#202522; overflow:hidden; }
+.campaign-photo { position:absolute; inset:0; height:100%; object-fit:cover; object-position:67% 2%; z-index:-2; }
+.campaign::after { content:''; position:absolute; inset:0; z-index:-1; background:linear-gradient(90deg,rgba(13,15,13,.83),rgba(17,21,19,.47) 36%,transparent 73%); }
+.campaign-content { padding:clamp(24px,4.4vw,85px) max(var(--unit),env(safe-area-inset-left)); }
+.edition { display:inline-flex; gap:9px; align-items:center; padding:6px 9px; background:var(--ink); color:var(--acid); }
+.edition i { width:8px; height:8px; background:currentColor; transform:rotate(45deg); }
+.campaign h1 { font-size:clamp(4rem,9.3vw,10rem); letter-spacing:-.054em; line-height:.88; margin:clamp(15px,2vw,28px) 0; overflow-wrap:normal; }
+.campaign h1 em { font-family:Georgia,'Times New Roman',serif; font-weight:400; letter-spacing:-.069em; }
+.campaign-note { font-size:clamp(.95rem,1.35vw,1.25rem); margin-bottom:19px; }
+.campaign-edge { position:absolute; bottom:0; right:max(var(--unit),env(safe-area-inset-right)); color:white; background:var(--blue); padding:13px 10px 14px; writing-mode:vertical-rl; font-family:Consolas,monospace; font-weight:700; font-size:.77rem; letter-spacing:.15em; }
+.category-rail { display:grid; grid-template-columns:repeat(5,1fr); background:var(--acid); padding:0 max(var(--unit),env(safe-area-inset-left)); }
+.category-rail a { min-height:51px; display:flex; justify-content:space-between; align-items:center; gap:4px; text-decoration:none; font-weight:800; padding:8px 12px; border-left:1px solid #1b1b1b45; }
+.category-rail a:last-child { border-right:1px solid #1b1b1b45; }
+.category-rail a:hover { background:var(--ink); color:var(--acid); }
+.section-heading { display:flex; justify-content:space-between; align-items:end; gap:15px; flex-wrap:wrap; margin-bottom:24px; }
+.products { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:clamp(10px,2vw,28px); align-items:start; }
+.product-card { min-width:0; }
+.card-media { position:relative; background:#e4e3df; }
+.card-media>a { display:block; overflow:hidden; }
+.card-media img { aspect-ratio:1; object-fit:contain; transition:transform .28s ease; }
+.card-media>a:hover img { transform:scale(1.04); }
+.favorite { position:absolute; top:7px; right:7px; border-color:transparent; }
+.favorite[aria-pressed=true] { color:#233acb; }
+.favorite[aria-pressed=true] .icon { fill:currentColor; }
+.card-meta { display:flex; justify-content:space-between; align-items:start; gap:5px; margin-top:9px; }
+.card-meta h3 { font-size:clamp(.95rem,1.24vw,1.1rem); }
+.card-meta a { text-decoration:none; }
+.card-meta a:hover { text-decoration:underline; }
+.price { white-space:nowrap; font-variant-numeric:tabular-nums; font-weight:700; }
+.card-foot { display:flex; align-items:center; justify-content:space-between; gap:5px; min-height:43px; }
+.card-colors { display:flex; gap:5px; }
+.chip { width:11px; height:11px; border-radius:50%; background:var(--swatch); border:1px solid #1b1b1b40; }
+.quick { min-height:44px; padding:4px 0 4px 5px; border:0; background:none; color:#2239ce; font-size:.84rem; font-weight:700; text-align:right; }
+.quick:hover { text-decoration:underline; }
+.home-look { display:grid; grid-template-columns:1.15fr .85fr; min-height:370px; color:white; background:var(--blue); }
+.home-look-media,.look-media { position:relative; }
+.home-look-media img { max-height:650px; height:100%; object-fit:cover; object-position:center 55%; }
+.home-look-copy { display:grid; align-content:center; justify-items:start; gap:16px; padding:clamp(25px,6vw,104px); }
+.home-look-copy .eyebrow { color:var(--acid); margin:0; }
+.home-look-copy .ink { margin-top:9px; }
+.home-look-copy .ink:hover { background:var(--acid); color:var(--ink); border-color:var(--acid); }
+.service-strip { display:grid; grid-template-columns:1fr 1fr; gap:20px; padding-block:28px; }
+.service-strip h2 { font:700 1rem/1.25 Arial,sans-serif; }
+.service-strip p { color:var(--muted); font-size:.88rem; margin-top:4px; }
+.site-footer { background:var(--ink); color:var(--paper); padding-block:35px max(23px,env(safe-area-inset-bottom)); }
+.footer-row { display:flex; gap:24px; justify-content:space-between; align-items:center; flex-wrap:wrap; }
+.site-footer .wordmark b { color:var(--acid); }
+.site-footer nav { display:flex; gap:15px; flex-wrap:wrap; }
+.site-footer a:not(.wordmark) { font-size:.9rem; text-underline-offset:3px; }
+.site-footer p { padding-top:19px; border-top:1px solid #ffffff3d; margin-top:24px; color:#e4e4dd; font-size:.78rem; }
+.shop-tools { display:flex; gap:14px; align-items:end; justify-content:space-between; padding-block:22px; border-bottom:1px solid var(--line); }
+.shop-tools .search { flex:1; max-width:480px; }
+label { font-weight:700; font-size:.88rem; }
+label:has(> input:not([type=checkbox])),label:has(> select) { display:grid; gap:5px; }
+input:not([type=checkbox]),select { width:100%; min-width:0; min-height:44px; padding:8px 10px; border:1px solid #777771; background:#fff; color:var(--ink); border-radius:0; font-size:1rem; }
+.shop-layout { display:grid; grid-template-columns:minmax(155px,.82fr) minmax(0,4fr); gap:clamp(15px,3vw,48px); padding-top:17px; }
+.shop-layout .products { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.filters summary { cursor:pointer; font-weight:800; min-height:44px; align-content:center; }
+.filters fieldset { border:0; border-top:1px solid var(--line); padding:8px 0 12px; margin:6px 0 0; min-width:0; }
+.filters legend { font-weight:800; padding-right:8px; font-size:.88rem; }
+.filter-checks { display:flex; flex-wrap:wrap; gap:0 12px; }
+.filter-checks label { display:flex; align-items:center; min-height:33px; gap:6px; font-weight:400; }
+input[type=checkbox] { width:17px; height:17px; margin:0; accent-color:var(--blue); }
+.filters .categories label { width:100%; }
+.price-fields { display:grid; grid-template-columns:1fr 1fr; gap:6px; }
+.result-count { margin:4px 0 15px; color:var(--muted); font-size:.9rem; }
+.empty { padding:28px 0; border-top:1px solid var(--line); display:grid; gap:13px; justify-items:start; }
+.empty h2 { font-size:clamp(1.5rem,3vw,2.7rem); }
+.detail-grid { display:grid; grid-template-columns:minmax(0,1.18fr) minmax(0,1fr); gap:clamp(20px,5vw,80px); margin-block:19px 55px; }
+.gallery { max-width:620px; }
+.gallery-main { aspect-ratio:1; object-fit:contain; background:#e4e3df; }
+.gallery-thumbs { display:flex; flex-wrap:wrap; gap:7px; margin-top:8px; }
+.gallery-thumbs button { width:69px; background:none; border:2px solid transparent; padding:2px; }
+.gallery-thumbs button[aria-pressed=true] { border-color:var(--blue); }
+.gallery-thumbs img { aspect-ratio:1; object-fit:cover; }
+.item-copy h1 { font-size:clamp(2.2rem,5vw,5.25rem); }
+.item-copy .description { max-width:47ch; margin-block:15px 20px; }
+.item-price { font-size:1.35rem; margin:12px 0; }
+.item-actions { display:flex; gap:8px; align-items:stretch; }
+.item-actions .favorite { position:static; border-color:var(--line); }
+.options { display:grid; gap:12px; margin-block:16px; }
+.option-group { padding:0; margin:0; border:0; min-width:0; }
+.option-group legend { margin-bottom:7px; font-weight:700; font-size:.9rem; }
+.option-list { display:flex; gap:5px; flex-wrap:wrap; }
+.option-list button { background:transparent; border:1px solid #aaa8a1; min-height:44px; min-width:44px; padding:6px 10px; display:flex; align-items:center; gap:6px; }
+.option-list button[aria-pressed=true] { border-color:var(--blue); box-shadow:inset 0 -3px var(--blue); }
+.option-list button:disabled { color:#62625c; text-decoration:line-through; background:#ededeb; }
+.option-status { min-height:22px; font-size:.88rem; color:var(--muted); }
+.form-msg { min-height:22px; font-size:.88rem; color:#9c1c23; }
+.looks { display:grid; grid-template-columns:1fr 1fr; align-items:start; gap:clamp(14px,4vw,62px); margin-top:26px; }
+.looks>article:nth-child(even) { margin-top:72px; }
+.look-heading { display:flex; gap:12px; align-items:baseline; margin-top:13px; flex-wrap:wrap; }
+.look-heading h2 { font-size:clamp(1.5rem,3vw,3rem); }
+.hotspot { display:grid; place-items:center; position:absolute; top:var(--y); left:var(--x); transform:translate(-50%,-50%); width:44px; height:44px; border:1px solid var(--ink); border-radius:50%; background:var(--acid); color:var(--ink); font-size:1.45rem; line-height:1; font-weight:700; text-decoration:none; transition:background .18s,scale .18s; }
+.hotspot:hover,.hotspot[aria-pressed=true] { background:#fff; scale:1.08; }
+.look-selection { display:grid; grid-template-columns:68px 1fr; align-items:center; min-height:80px; gap:12px; margin-top:15px; border-top:1px solid var(--line); }
+.look-selection p { font-size:.88rem; }
+.look-selection > p { grid-column:1/-1; }
+.products.is-empty { grid-template-columns:1fr; }
+.cart-layout { display:grid; grid-template-columns:minmax(0,1.65fr) minmax(255px,.86fr); gap:clamp(14px,4vw,56px); align-items:start; margin-top:29px; }
+.cart-line { display:grid; grid-template-columns:clamp(68px,10vw,112px) minmax(0,1fr) auto; gap:12px; padding-block:12px; border-top:1px solid var(--line); align-items:start; }
+.cart-line p { color:var(--muted); font-size:.88rem; margin:3px 0; }
+.cart-line h3 a { text-decoration:none; }
+.cart-line h3 a:hover { text-decoration:underline; }
+.quantity { display:inline-flex; align-items:center; gap:4px; }
+.quantity button { min-width:33px; min-height:40px; background:transparent; border:1px solid var(--line); }
+.quantity output { min-width:23px; text-align:center; font-variant-numeric:tabular-nums; }
+.remove { padding:5px 0; min-height:42px; background:none; border:0; text-decoration:underline; font-size:.8rem; }
+.summary-card { background:#e8e8e2; padding:clamp(13px,3vw,25px); border-top:4px solid var(--blue); }
+.summary-card h2 { font-size:clamp(1.65rem,3vw,2.8rem); margin-bottom:16px; }
+.summary-card dl { margin:0 0 13px; }
+.summary-card dl div { display:flex; justify-content:space-between; gap:7px; padding:7px 0; border-top:1px solid #b6b6af; }
+.summary-card dd { margin:0; font-weight:700; white-space:nowrap; }
+.summary-card .total { font-weight:800; border-top-color:var(--ink); }
+.summary-card p { color:var(--muted); font-size:.86rem; margin:6px 0 10px; }
+.summary-card .button { width:100%; margin-top:8px; }
+.promo-row { display:flex; gap:6px; margin-top:5px; }
+.promo-row button { min-height:44px; padding-inline:8px; border:1px solid var(--ink); background:transparent; }
+.form-box { border-top:1px solid var(--line); padding-top:14px; }
+.form-box h2 { font-size:clamp(1.6rem,3.2vw,2.5rem); margin-bottom:13px; }
+.form-fields { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-block:13px; }
+.form-fields label:has([name=street]),.form-fields label:has([name=email]) { grid-column:1/-1; }
+.checkout-method { padding:13px 0; border-top:1px solid var(--line); margin-top:18px; }
+.checkout-method p { margin:6px 0; }
+.confirmation { display:grid; gap:14px; justify-items:start; background:#e8e8e2; padding:clamp(18px,4vw,44px); margin-top:24px; border-top:4px solid var(--blue); }
+.confirmation h2 { font-size:clamp(1.6rem,4vw,3.2rem); }
+dialog { background:var(--paper); color:var(--ink); border:0; padding:0; max-width:none; }
+dialog::backdrop { background:#15152894; }
+dialog.drawer { margin:0 0 0 auto; inset:0 0 0 auto; width:min(100%,480px); height:100%; max-height:100%; }
+dialog.quick-dialog { width:min(calc(100% - 24px),470px); max-height:calc(100% - 24px); }
+.dialog-inner { padding:clamp(16px,4vw,25px); }
+.dialog-heading { display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:12px; }
+.dialog-heading h2 { font-size:1.8rem; }
+.drawer-cart p { margin-bottom:10px; }
+.drawer-cart>.button { margin-top:12px; }
+@media (max-width:950px) {
+  .products { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .shop-layout .products { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (max-width:690px) {
+  .site-nav { min-height:62px; gap:6px; position:relative; }
+  .nav-menu { display:inline-grid; justify-self:start; border:none; margin-left:-6px; }
+  .nav-links { display:none; position:absolute; z-index:3; top:100%; left:0; right:0; background:var(--paper); border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:8px var(--unit); }
+  .nav-links.is-open { display:flex; }
+  .nav-actions { gap:2px; }
+  .nav-actions a { min-width:41px; justify-content:center; }
+  .nav-actions .label { display:none; }
+  .campaign { min-height:clamp(535px,145vw,690px); }
+  .campaign-photo { object-position:64% 38%; }
+  .campaign::after { background:linear-gradient(0deg,#111613e8,rgba(19,22,19,.12) 81%); }
+  .campaign-content { padding-right:34px; }
+  .campaign h1 { font-size:clamp(3.3rem,12.7vw,5rem); }
+  .campaign-edge { right:0; padding:8px 5px; font-size:.63rem; }
+  .category-rail { grid-template-columns:repeat(3,1fr); padding:0; }
+  .category-rail a { min-height:44px; font-size:.83rem; border-bottom:1px solid #1b1b1b45; }
+  .products { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .home-look { grid-template-columns:1fr; }
+  .home-look-media img { max-height:520px; aspect-ratio:1.16; }
+  .shop-tools { gap:7px; }
+  .shop-tools label:last-child { width:min(41%,180px); }
+  .shop-layout { grid-template-columns:1fr; gap:8px; }
+  .filters { border-bottom:1px solid var(--line); }
+  .filters .categories label { width:auto; }
+  .filter-checks label { min-height:44px; }
+  .detail-grid,.cart-layout { grid-template-columns:1fr; }
+  .looks { grid-template-columns:1fr; }
+  .looks>article:nth-child(even) { margin-top:18px; }
+  .quantity button { min-width:39px; min-height:44px; }
+}
+@media (max-width:360px) {
+  .wordmark { font-size:1.75rem; }
+  .cart-line { grid-template-columns:59px minmax(0,1fr) auto; gap:6px; }
+  .cart-line h3,.cart-line>.price { font-size:.85rem; }
+  .quantity button { min-width:31px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  *,*::before,*::after { scroll-behavior:auto !important; transition:none !important; animation:none !important; }
+}
+
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f5f5f2">
+  <meta name="description" content="RITEM. / Trgovina. Predstavitvena trgovina sodobnih mestnih oblačil.">
+  <title>Trgovina | RITEM.</title>
+  <link rel="icon" href="assets/ritem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body data-page="trgovina">
+  <a class="skip" href="#vsebina">Preskoči na vsebino</a>
+  <header id="site-header"></header>
+  <main id="vsebina" class="wrap shop section"><p class="eyebrow">KOLEKCIJA 01 / MESTO V GIBANJU</p><h1>Trgovina<span class="dot">.</span></h1><div class="shop-tools"><label class="search">Iskanje<input id="iskanje" type="search" placeholder="Išči po nazivu ali kategoriji" autocomplete="off"></label><label>Razvrsti<select id="sort"><option value="">Izbor RITEM.</option><option value="price-asc">Cena naraščajoče</option><option value="price-desc">Cena padajoče</option><option value="name">Po abecedi</option></select></label></div><div class="shop-layout"><details id="filter-panel" class="filters" open><summary>Filtri</summary><form id="filters"></form></details><section aria-label="Rezultati"><p id="result-count" class="result-count" role="status"></p><div id="catalog" class="products"></div></section></div></main>
+  <footer id="site-footer"></footer>
+  <div id="dialogs"></div>
+  <div class="sr-only" id="announce" role="status"></div>
+</body>
+</html>
