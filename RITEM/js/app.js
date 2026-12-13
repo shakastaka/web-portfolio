@@ -13,7 +13,7 @@ window.addEventListener('ritem-change',(event) => {
   const {detail} = event;
   if (detail === 'favorites' || detail === 'restore') {
     const focused = document.activeElement?.dataset.favorite;
-    const next = focused && $('#favorites [data-favorite]').filter((button) => button.dataset.favorite !== focused);
+    const next = focused && $$('#favorites [data-favorite]').filter((button) => button.dataset.favorite !== focused);
     favorites();
     if (page === 'priljubljeni' && focused) {
       const buttons = $$('#favorites [data-favorite]');
